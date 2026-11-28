@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Hoş Geldiniz — Betify TR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./files1/popup.css">
+  <script src="./files1/popup.js" defer=""></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      PopupLander(); // only for lander.html
+    });
+  </script>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: url("files1/img/des.png") no-repeat center center;
+      background-size: cover;
+    }
+
+    /* Mobile (max 600px) */
+    @media (max-width: 600px) {
+      body {
+        background: url("files1/img/mob.png") no-repeat center center;
+        background-size: cover;
+      }
+    }
+
+    /* Tablet (601px – 1024px) */
+    @media (min-width: 601px) and (max-width: 1024px) {
+      body {
+        background-image: url("files1/img/des.png");
+      }
+    }
+
+    /* Desktop (above 1024px) */
+    @media (min-width: 1025px) {
+      body {
+        background-image: url("files1/img/des.png");
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <section class="hero">
+    <h1 style="font-size: 5px;"> Hoş Geldiniz<br> Betify TR </h1>
+    <footer style="font-size: 5px;">
+      © 2025 Budget Trails TR — Tüm hakları saklıdır.
+    </footer>
+  </section>
+
+
+</section><div class="modal-backdrop" style="display: flex;">
+      <div class="modal" role="dialog" aria-modal="true" aria-label="Gizlilik Bildirimi">
+        <h3>Betify'a Hoş Geldiniz</h3>
+        <p>1000 € Hoş Geldin Bonusu + 250 Freespin. 18 yaşından büyük müsünüz?</p>
+        <div class="modal-actions">
+          <button class="btn" id="age-yes">Evet, kabul ediyorum</button>
+          <button class="btn ghost" id="age-no">Kapat</button>
+        </div>
+      </div></div></body></html>
